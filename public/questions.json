@@ -1,0 +1,18 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is React?",
+    "answer": "React is a JavaScript library for building user interfaces."
+  },
+  {
+    "id": 2,
+    "question": "What is useState?",
+    "answer": "useState is a React Hook that allows you to add state to function components."
+  },
+  {
+    "id": 3,
+    "question": "What is JSX?",
+    "answer": "JSX is a syntax extension for JavaScript, commonly used with React."
+  }
+]
